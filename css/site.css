@@ -744,3 +744,8 @@ body.filters-stuck .site-header::before { opacity: 0; }
   .lbl-wide { display: none; }
   .lbl-narrow { display: inline; }
 }
+
+/* Small call-out under the About bio */
+.intro-note { grid-column: 2; margin: 22px 0 0 !important; font-size: 12.5px; letter-spacing: 0.04em; }
+.intro-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.intro-note a:hover { color: #0000F5; }
